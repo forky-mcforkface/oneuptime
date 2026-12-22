@@ -29,7 +29,7 @@
     "http-proxy-agent": "^7.0.2",
     "https-proxy-agent": "^7.0.5",
     "mssql": "^12.7.0",
-    "mysql2": "^3.22.6",
+    "mysql2": "^3.25.0",
     "net-snmp": "^3.26.1",
     "pg": "^8.22.0",
     "ping": "^0.4.4",
